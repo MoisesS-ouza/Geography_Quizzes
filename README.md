@@ -8,7 +8,7 @@ It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it 
 > **Note:** Will add more in the future.
 
 ### Additional notes
-Maps used:\
+Maps used:
 * Central America: https://gisgeography.com/central-america-blank-map/ 
 * North America: https://gisgeography.com/north-america-blank-map-country-outlines/
 * South America: https://gisgeography.com/south-america-blank-map-country-outlines/
