@@ -6,7 +6,7 @@ import os
 SAVE_FILE = 'saved_progress.csv'
 
 screen = turtle.Screen()
-screen.title('Central America Countries Game')
+screen.title('Central American Countries Game')
 image = 'Central-America-Countries.gif'
 screen.addshape(image)
 turtle.shape(image)
@@ -15,7 +15,7 @@ writer_pen = Turtle()
 writer_pen.hideturtle()
 writer_pen.penup()
 
-data = pandas.read_csv('Central America Countries.csv')
+data = pandas.read_csv('Central American Countries.csv')
 country_names_list = data['country'].to_list()
 coordinates_x = data['x'].to_list()
 coordinates_y = data['y'].to_list()

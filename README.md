@@ -4,6 +4,7 @@ It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it 
 
 ## Continents
 * The Americas (North America, Central America, The Caribbean and South America)
+* Europe
 
 > **Note:** Will add more in the future.
 
@@ -13,3 +14,4 @@ Maps used:
 * North America: https://gisgeography.com/north-america-blank-map-country-outlines/
 * South America: https://gisgeography.com/south-america-blank-map-country-outlines/
 * The Caribbean: https://www.deviantart.com/thegreatlocust/art/Blank-Map-Of-The-Caribbean-731200486
+* Europe: https://gisgeography.com/europe-blank-map-country-outlines/

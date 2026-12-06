@@ -6,7 +6,7 @@ import os
 SAVE_FILE = 'saved_progress.csv'
 
 screen = turtle.Screen()
-screen.title('South America Countries Game')
+screen.title('South American Countries Game')
 image = 'South-America-Country-Blank-Map.gif'
 screen.addshape(image)
 turtle.shape(image)
