@@ -30,11 +30,11 @@ for i in range(len(country_names_list)):
 
 if os.path.exists(SAVE_FILE):
     saved_data = pandas.read_csv(SAVE_FILE)
-    correct_guesses = saved_data['state'].to_list()
-    for state in correct_guesses:
-        if state in data_dictionary:
-            writer_pen.goto(data_dictionary[state])
-            writer_pen.write(state, align='center', font=('Arial', 9, 'bold'))
+    correct_guesses = saved_data['country'].to_list()
+    for country in correct_guesses:
+        if country in data_dictionary:
+            writer_pen.goto(data_dictionary[country])
+            writer_pen.write(country, align='center', font=('Arial', 9, 'bold'))
 else:
     correct_guesses = []
 
@@ -59,7 +59,7 @@ while len(correct_guesses) < len(country_names_list):
         writer_pen.write(answer_country, align='center', font=('Arial', 9, 'bold'))
         correct_guesses.append(answer_country)
 
-        progress_data = pandas.DataFrame({'state': correct_guesses})
+        progress_data = pandas.DataFrame({'country': correct_guesses})
         progress_data.to_csv(SAVE_FILE)
 
 if len(correct_guesses) == len(data_dictionary) and os.path.exists(SAVE_FILE):
