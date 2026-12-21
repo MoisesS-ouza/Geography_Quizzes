@@ -7,8 +7,11 @@ It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it 
 * Europe
 * Asia
 * Oceania
+* Africa
 
-> **Note:** Will add more in the future.
+> **Note:** Continents finished
+
+> **Note:** Thinking about adding countries in the future
 
 ### Additional notes
 Maps used:
@@ -19,3 +22,4 @@ Maps used:
 * Europe: https://gisgeography.com/europe-blank-map-country-outlines/
 * Asia: https://gisgeography.com/asia-blank-map-country-outlines/
 * Oceania: https://gisgeography.com/oceania-blank-map-country-outlines/
+* Africa: https://gisgeography.com/blank-africa-map-country-outlines/

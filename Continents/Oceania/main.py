@@ -6,7 +6,7 @@ import os
 SAVE_FILE = 'saved_progress.csv'
 
 screen = turtle.Screen()
-screen.title('Ocenian Countries Game')
+screen.title('Oceanian Countries Game')
 image = 'Oceania-Blank-Map.gif'
 screen.addshape(image)
 turtle.shape(image)
