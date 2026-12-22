@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
+from continents import Continents
 
 class Gamemode(tk.Toplevel):
     def __init__(self, parent):
@@ -18,7 +19,7 @@ class Gamemode(tk.Toplevel):
         self.country_image = tk.PhotoImage(file='images/South_Korea.png')
         self.previous_btn_image = tk.PhotoImage(file='images/Back_button.png')
 
-        self.grid_columnconfigure((0, 1), weight=1)
+        self.grid_columnconfigure(0, weight=1)
 
         self.setup_styles()
         self.create_widgets()
@@ -42,7 +43,7 @@ class Gamemode(tk.Toplevel):
     def create_widgets(self):
 
         header = ttk.Frame(self, padding=15, style='Selection.TFrame')
-        header.grid(row=0, column=0, padx=(0, 10), pady=10, columnspan=2, sticky='ew')
+        header.grid(row=0, column=0, pady=10, sticky='ew')
         header.grid_columnconfigure(0, weight=1)
 
         button_frame = ttk.Frame(self, padding=15, style='Button.TFrame')
@@ -60,8 +61,9 @@ class Gamemode(tk.Toplevel):
             text='Continents', 
             image=self.continent_image, 
             style='ContinentButton.TButton',
-            compound='top')
-        continents_button.grid(row=0, column=0, sticky='w', padx=30)
+            compound='top',
+            command=self.next_page)
+        continents_button.grid(row=0, column=0, padx=30)
 
         countries_button = ttk.Button(
             button_frame, 
@@ -69,9 +71,14 @@ class Gamemode(tk.Toplevel):
             image=self.country_image, 
             style='CountryButton.TButton',
             compound='top')
-        countries_button.grid(row=0, column=1, sticky='w')
+        countries_button.grid(row=0, column=1)
 
     def go_back(self):
         self.parent.deiconify()
         self.destroy()
+
+    def next_page(self):
+        self.withdraw()
+        Continents(self)
+
 

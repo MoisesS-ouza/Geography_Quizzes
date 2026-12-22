@@ -15,7 +15,7 @@ writer_pen = Turtle()
 writer_pen.hideturtle()
 writer_pen.penup()
 
-data = pandas.read_csv('North America Countries.csv')
+data = pandas.read_csv('North-America-Countries.csv')
 country_names_list = data['country'].to_list()
 coordinates_x = data['x'].to_list()
 coordinates_y = data['y'].to_list()
@@ -64,4 +64,3 @@ while len(correct_guesses) < len(country_names_list):
 
 if len(correct_guesses) == len(data_dictionary) and os.path.exists(SAVE_FILE):
     os.remove(SAVE_FILE)
-

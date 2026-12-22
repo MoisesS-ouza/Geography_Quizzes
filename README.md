@@ -33,3 +33,7 @@ Images used:
 * https://www.canva.com/ (Go back button)
 * https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg
 * https://commons.wikimedia.org/wiki/File:AfricanUnion-map.png
+* https://en.wikipedia.org/wiki/File:Nintendo%27s_distribution_in_the_Americas_%28crop%29.png
+* https://commons.wikimedia.org/wiki/File:Green_Map_of_Europe_With_Borders_of_Countries_and_Without_Dotted_Lines.png
+* https://pixabay.com/vectors/map-asia-continent-rotated-307197/
+* https://commons.wikimedia.org/wiki/File:Oceania.png
