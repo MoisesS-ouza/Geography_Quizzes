@@ -13,6 +13,11 @@ It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it 
 
 > **Note:** Thinking about adding countries in the future
 
+## Full Game
+* Main Menu - Completed
+* Gamemode menu - Completed
+* Continents menu - Work in Progress...
+
 ### Additional notes
 Maps used:
 * Central America: https://gisgeography.com/central-america-blank-map/ 
@@ -23,3 +28,8 @@ Maps used:
 * Asia: https://gisgeography.com/asia-blank-map-country-outlines/
 * Oceania: https://gisgeography.com/oceania-blank-map-country-outlines/
 * Africa: https://gisgeography.com/blank-africa-map-country-outlines/
+
+Images used:
+* https://www.canva.com/ (Go back button)
+* https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg
+* https://commons.wikimedia.org/wiki/File:AfricanUnion-map.png
