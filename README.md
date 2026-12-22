@@ -16,7 +16,9 @@ It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it 
 ## Full Game
 * Main Menu - Completed
 * Gamemode menu - Completed
-* Continents menu - Work in Progress...
+* Continents menu - Completed
+* South America tab - Completed
+* Game logic using tkinter - Work in progress...
 
 ### Additional notes
 Maps used:
