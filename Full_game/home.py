@@ -59,12 +59,18 @@ class GeographyApp(tk.Tk):
         self.quit_btn = ttk.Button(btn_frame, text='Quit', style='Main.TButton', command=self.quit)
         self.quit_btn.grid(row=2, column=1, pady=(10, 0))
 
+    def back_to_first(self):
+        for child in list(self.winfo_children()):
+            if isinstance(child, tk.Toplevel):
+                child.destroy()
+        self.deiconify()
+
     def quit(self):
         self.destroy()
 
     def gamemode_window(self):
         self.withdraw()
-        Gamemode(self)
+        Gamemode(self, self)
 
 
 geography_quiz = GeographyApp()

@@ -3,8 +3,9 @@ from tkinter import ttk
 from continents import Continents
 
 class Gamemode(tk.Toplevel):
-    def __init__(self, parent):
-        super().__init__(parent)
+    def __init__(self, root, parent):
+        super().__init__(root)
+        self.root = root
         self.parent = parent
         self.title('Gamemode')
         self.geometry('600x400')
@@ -79,6 +80,6 @@ class Gamemode(tk.Toplevel):
 
     def next_page(self):
         self.withdraw()
-        Continents(self)
+        Continents(self.root, self)
 
 
