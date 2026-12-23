@@ -3,7 +3,7 @@ This project is basically a collection of geography quizzes in which you have to
 It's a project that I built inspired by Angela Yu 100 Days of Code. Go check it out: https://www.udemy.com/course/100-days-of-code/. I will probably add more continents/countries soon. 
 
 ## Continents
-* The Americas (North America, Central America, The Caribbean and South America)
+* The Americas (North America (excluding The Caribbean), The Caribbean and South America)
 * Europe
 * Asia
 * Oceania
