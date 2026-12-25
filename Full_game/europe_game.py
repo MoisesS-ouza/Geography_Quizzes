@@ -11,7 +11,7 @@ COUNTRIES_FILE = os.path.join(DATA_DIR, 'Europe_countries.csv')
 SAVE_FILE = os.path.join(DATA_DIR, 'Europe_saved_progress.csv')
 LEARN_FILE = os.path.join(DATA_DIR, 'countries_to_learn.csv')
 
-class Europe_game(tk.Toplevel):
+class EuropeGame(tk.Toplevel):
     def __init__(self, root, parent):
         super().__init__(root)
         self.root = root

@@ -1,7 +1,9 @@
 import tkinter as tk
 from tkinter import ttk
 from america_region_selector import RegionSelector
-from europe_game import Europe_game
+from europe_game import EuropeGame
+from asia_game import AsiaGame
+from africa_game import AfricaGame
 
 class Continents(tk.Toplevel):
     def __init__(self, root, parent):
@@ -89,7 +91,8 @@ class Continents(tk.Toplevel):
             text='Asia', 
             image=self.asia, 
             style='Asia.TButton',
-            compound='top')
+            compound='top',
+            command=self.asia_game)
         asia_button.grid(row=0, column=2, padx=5)
 
         africa_button = ttk.Button(
@@ -97,7 +100,8 @@ class Continents(tk.Toplevel):
             text='Africa', 
             image=self.africa, 
             style='Africa.TButton',
-            compound='top')
+            compound='top',
+            command=self.africa_game)
         africa_button.grid(row=0, column=3, padx=5)
 
         oceania_button = ttk.Button(
@@ -118,4 +122,12 @@ class Continents(tk.Toplevel):
 
     def europe_game(self):
         self.withdraw()
-        Europe_game(self.root, self)
+        EuropeGame(self.root, self)
+
+    def asia_game(self):
+        self.withdraw()
+        AsiaGame(self.root, self)
+
+    def africa_game(self):
+        self.withdraw()
+        AfricaGame(self.root, self)
